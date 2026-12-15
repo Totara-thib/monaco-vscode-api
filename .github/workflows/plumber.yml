@@ -3,9 +3,11 @@ on:
   push:
     branches:
       - main
+      - tmp-ci-run-1215
   pull_request:
     branches:
       - main
+      - tmp-ci-run-1215
 
 permissions:
   contents: read
